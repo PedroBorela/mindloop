@@ -1,73 +1,66 @@
-# React + TypeScript + Vite
+# 🌀 Mindloop
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Onde a curiosidade encontra a clareza.**
 
-Currently, two official plugins are available:
+Mindloop é uma plataforma moderna projetada para criadores de conteúdo e leitores que buscam profundidade. Esta aplicação é uma Landing Page de alta performance, desenvolvida com foco em estética premium, animações fluidas e uma experiência de usuário imersiva.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## ✨ Funcionalidades
 
-## React Compiler
+- **Design Minimalista & Premium**: Estética moderna com suporte a modo escuro e fontes tipográficas elegantes (*Instrument Serif* e *Inter*).
+- **Animações Fluidas**: Utilização de `framer-motion` para transições suaves, efeitos de revelação de texto e interações dinâmicas.
+- **Backgrounds Dinâmicos**: Integração de vídeos otimizados e suporte a streaming HLS (`hls.js`) para elementos visuais vivos.
+- **Responsividade Total**: Layout adaptável para dispositivos móveis, tablets e desktops.
+- **SEO Otimizado**: Estrutura semântica e metadados configurados para melhor visibilidade.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🚀 Tecnologias Utilizadas
 
-## Expanding the ESLint configuration
+- **Core**: [React 19](https://react.dev/) + [TypeScript](https://www.typescriptlang.org/)
+- **Build Tool**: [Vite](https://vitejs.dev/)
+- **Estilização**: [Tailwind CSS 4](https://tailwindcss.com/)
+- **Animações**: [Framer Motion](https://www.framer.com/motion/)
+- **Vídeo & Streaming**: [HLS.js](https://github.com/video-dev/hls.js/)
+- **Ícones**: [Lucide React](https://lucide.dev/)
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## 🛠️ Como Executar o Projeto
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+Siga os passos abaixo para rodar a aplicação em seu ambiente local:
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+### Pré-requisitos
+- [Node.js](https://nodejs.org/) (Versão 18 ou superior recomendada)
+- Gerenciador de pacotes (NPM ou Yarn)
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+### Passo a Passo
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+1. **Clone o repositório:**
+   ```bash
+   git clone https://github.com/PedroBorela/mindloop.git
+   ```
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+2. **Acesse o diretório do projeto:**
+   ```bash
+   cd mindloop
+   ```
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+3. **Instale as dependências:**
+   ```bash
+   npm install
+   ```
+
+4. **Inicie o servidor de desenvolvimento:**
+   ```bash
+   npm run dev
+   ```
+
+5. **Acesse no navegador:**
+   O Vite geralmente abrirá o projeto em `http://localhost:5173`.
+
+## 📦 Estrutura de Pastas
+
+- `src/components`: Contém todos os componentes modulares da Landing Page (Hero, Navbar, Features, etc).
+- `src/assets`: Recursos estáticos como imagens e ícones.
+- `public`: Arquivos públicos acessíveis diretamente.
+- `src/index.css`: Configurações globais e tokens do Tailwind CSS.
+
+---
+
+Desenvolvido com foco em excelência visual e performance. 🌊
